@@ -1,0 +1,546 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+/* 
+Semi bold 600
+bold 700
+Extra bold 800
+*/
+
+
+/* Загальні стилі */
+body {
+  margin: 0;
+
+  font-family: "Manrope", sans-serif;  
+  
+  background-color: #202020;
+  color: #959595;
+
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+
+}
+
+ img {
+  max-width: 100%;
+}
+
+a {
+  color: #DEDEDE;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+a:hover {
+  opacity: 0.6;
+
+}
+
+.container {
+  max-width: 1250px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 15px;
+}
+
+.title {
+  margin-top: 0;
+  font-size: 36px;
+  text-align: center;
+  color: #DEDEDE;
+}
+
+.logo {
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* button */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 15px 48px;
+
+  font-size: 16px;
+  border-radius: 4px;
+
+  background: #9d9d9d;;
+  color: #FFFFFF;
+}
+
+.btn::before {
+  content: "";
+
+  width: 21px;
+  height: 21px;
+
+  background-image: url(./images/mail.svg);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
+
+.burger__menu {
+  display: none;
+
+}
+
+.burger__menu-icon {
+
+}
+/* button */
+
+/* Header */
+
+
+.header {
+  padding: 20px 0;
+  background: rgba(50, 50, 50, 0.7);
+  backdrop-filter: blur(10px);
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.header__nav {
+  display: flex;
+  gap: 60px;
+
+}
+
+.header__link {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+/* Welcome */
+
+
+
+.welcome {
+  margin-top: 105px;
+
+
+}
+
+.welcome .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcome__desc {
+
+}
+
+.welcome__title {
+margin-top: 0;
+margin-bottom:  24px;
+width: 505px;
+
+font-weight: 700;
+font-size: 54px;
+line-height: 1.19;
+
+color: #dedede;
+}
+
+.welcome__text {
+  margin-bottom: 88px;
+  width: 410px;
+
+}
+
+.welcome__btn {
+  
+
+}
+
+.welcome__img {
+  margin-right: 80px;
+  width: 400px;
+  height: 400px;
+
+  border-radius: 50%;
+}
+
+/* Works */
+
+.works {
+  margin-top: 145px;
+
+}
+
+
+.works__btn {
+  padding: 0;
+  margin-bottom: 80px;
+  font-weight: 700;
+  font-size: 16px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 26px;
+
+  font-family: 'Manrope';
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+
+  background-color: transparent;
+  border: none;
+
+  color: #DEDEDE;
+  opacity: 0.7;
+
+}
+
+
+.works__wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+
+  padding-top: 140px;
+
+}
+
+.work {
+  height: 890px;
+  position: relative;
+
+}
+
+.work:nth-child(odd) {
+  margin-top: -140px;
+}
+
+.work__img {
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.work-text {
+  opacity: 0;
+
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 700;
+  font-size: 45px;
+
+  transition: opacity 0.6s;
+}
+
+.work:hover .work-text {
+  opacity: 1;
+}
+
+/* Projects */
+
+.projects {
+  margin-top: 200px;
+
+}
+
+.container {
+
+}
+
+
+
+.projects__title {
+  margin-bottom: 65px;
+}
+
+.projects__wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+
+}
+
+.projects-imag {
+
+  width: 400px;
+  height: 400px;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.projects--vertical .projects-imag {
+  height: 560px;
+}
+
+/* Contact */
+
+
+.contact {
+  margin-top: 240px;
+
+}
+
+.contact .container {
+  max-width: 530px;
+  text-align: center;
+
+}
+
+.contact__title {
+  margin-bottom: 24px;
+
+}
+
+.contact__text {
+  margin-top: 0;
+  margin-bottom: 50px;
+
+  font-size: 26px;
+}
+
+
+/* Footer */
+
+.footer {
+  margin-top: 125px;
+  padding: 40px 0;
+  border-top: 1px solid #696969;
+
+}
+
+ .footer  .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+
+}
+
+.footer__copy {
+  font-size: 16px;
+  margin: 0;
+
+}
+
+.footer__copy span {
+  color: #ECECEC;
+}
+
+.socials {
+  display: flex;
+  gap: 40px;
+
+}
+
+.socials__img {
+  display: flex;
+
+}
+
+.socials__links {
+
+}
+
+@media (max-width: 1100px) {
+  .welcome__img {
+    margin-right: 0;
+}
+
+}
+
+@media (max-width: 950px) {
+
+   .welcome {
+    margin-top: 70px;
+  }
+
+  .welcome .container {
+    flex-direction: column-reverse;
+    gap: 65px;
+
+  }
+
+  .welcome__title {
+    width: auto;
+  }
+
+  .welcome__text {
+    margin-bottom: 50px;
+    width: auto;
+  }
+
+  .welcome__desc {
+    text-align: center;
+  }
+
+  .work {
+    height: 600px;
+  }
+}
+
+@media (max-width: 850px) {
+  .projects-imag {
+    height: 300px;
+    width: 300px;
+  }
+
+  .works, .projects, .contact{
+    margin-top: 100px;
+  }
+
+  
+}
+
+@media (max-width: 770px) {
+  .welcome__title {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 700px) {
+  .footer .container {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 35px;
+  }
+
+}
+
+@media (max-width: 650px) {
+  .projects-imag {
+    width: 100%;
+    height: 360px;
+  }
+
+  .works__wrapper {
+    grid-template-columns: 1fr;
+  }
+
+
+.work:nth-child(odd) {
+  margin-top: 0;
+}
+
+.works__wrapper {
+  padding-top: 0;
+}
+}
+
+@media (max-width: 500px) {
+  .header__nav {
+    display: none;
+  }
+
+  .welcome__img {
+    width: 240px;
+    height: 240px;
+  }
+
+  .btn {
+    padding: 16px 20px;
+  }
+
+  .works__btn {
+    margin-bottom: 40px;
+    
+  }
+
+  .work-text {
+    font-size: 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .projects__title {
+    margin-bottom: 35px;
+  }
+
+  .contact__title {
+    margin-bottom: 12px;
+  }
+
+  .contact .container {
+    max-width: 270px;
+  }
+
+  .contact__text {
+    font-size: 18px;
+  }
+
+  .contact{
+    margin-bottom: 100px;
+  }
+
+  .header {
+    position: relative;
+  }
+
+  .burger__menu {
+    display: block;
+    background: transparent;
+    padding: 0;
+    border: none;
+
+    position: absolute;
+    top: 29px;
+    right: 15px;
+  }
+
+   .burger__menu-icon {
+    height: 24px;
+    width: 30px;
+    object-fit: contain;
+    object-position: center;
+  }
+
+  .header.header--mobile .header__nav {
+    display: flex;
+    align-self: center;
+  }
+
+  .header--mobile .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+
+}
+
+@media (max-width: 430px) {
+  .welcome__title {
+    font-size: 26px;
+  }
+
+}
+
+
